@@ -141,3 +141,6 @@ mydb.close()
 ##########main##########################
 # cd /d/lost-and-found-tracker
 # code .
+#or---------------------
+# cd /d/lost-and-found-tracker
+# code OOPs_MySQL/main.py
